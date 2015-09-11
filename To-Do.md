@@ -13,11 +13,11 @@ Welcome to the stupid-simple-console wiki!
  * MANAGERS
 
 3. Database
- * project
+ * projects
     * project_id
     * project_name
     * project_status
- * role
+ * roles
     * role_id
     * role_name
     * level
@@ -30,9 +30,9 @@ Welcome to the stupid-simple-console wiki!
  * project_server
     * project_id
     * arn
- * server
+ * servers
     * arn (Primary Key)
     * server_name
     * type (single|group)
- * user (from https://github.com/jasongrimes/silex-simpleuser/)
+ * users (from https://github.com/jasongrimes/silex-simpleuser/)
   
